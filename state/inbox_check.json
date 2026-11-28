@@ -9,18 +9,18 @@
       "open_id": "-000VaQHDI7OjSPW8ae4jF_ovPLH_WZG1Npk"
     }
   },
-  "checked": "2026-11-28T18:25:19+00:00",
+  "checked": "2026-11-28T18:40:37+00:00",
   "sends": {
-    "fashion-0056:tiktok": {
+    "fashion-0058:tiktok": {
       "data": {
         "status": "SEND_TO_USER_INBOX"
       },
       "error": {
         "code": "ok",
-        "log_id": "20261129022521AD95502D004B7B4E493A",
+        "log_id": "20261129024038DA96AAD09642F90930EA",
         "message": ""
       },
-      "sent": "2026-11-27T18:33:10+00:00"
+      "sent": "2026-11-28T18:30:25+00:00"
     },
     "fashion-0070:tiktok": {
       "data": {
@@ -28,7 +28,7 @@
       },
       "error": {
         "code": "ok",
-        "log_id": "20261129022522B0A8BC78B1FDB771D284",
+        "log_id": "202611290240394994C4F479ED5EF87031",
         "message": ""
       },
       "sent": "2026-11-28T10:31:10+00:00"
@@ -39,7 +39,7 @@
       },
       "error": {
         "code": "ok",
-        "log_id": "202611290225225B4883D8D5059B3D070D",
+        "log_id": "2026112902403986DC1BBF0EE60D1F1FCB",
         "message": ""
       },
       "sent": "2026-11-28T14:33:23+00:00"

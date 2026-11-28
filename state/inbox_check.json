@@ -9,7 +9,7 @@
       "open_id": "-000VaQHDI7OjSPW8ae4jF_ovPLH_WZG1Npk"
     }
   },
-  "checked": "2026-11-28T23:42:55+00:00",
+  "checked": "2026-11-28T23:58:01+00:00",
   "sends": {
     "fashion-0058:tiktok": {
       "data": {
@@ -17,7 +17,7 @@
       },
       "error": {
         "code": "ok",
-        "log_id": "20261129074257CABEB3E49DF2B8B26F5A",
+        "log_id": "20261129075804EFA44EAF340A4EC2613F",
         "message": ""
       },
       "sent": "2026-11-28T18:30:25+00:00"
@@ -28,7 +28,7 @@
       },
       "error": {
         "code": "ok",
-        "log_id": "202611290742573278FDD0C9F552BE9299",
+        "log_id": "202611290758044183F9D5B4682B6D0D6E",
         "message": ""
       },
       "sent": "2026-11-28T10:31:10+00:00"
@@ -39,7 +39,7 @@
       },
       "error": {
         "code": "ok",
-        "log_id": "2026112907425749293EB8EB2AB2326CA9",
+        "log_id": "202611290758044183F9D5B4682B6D0D83",
         "message": ""
       },
       "sent": "2026-11-28T14:33:23+00:00"

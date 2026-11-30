@@ -9,7 +9,7 @@
       "open_id": "-000VaQHDI7OjSPW8ae4jF_ovPLH_WZG1Npk"
     }
   },
-  "checked": "2026-11-30T04:56:52+00:00",
+  "checked": "2026-11-30T05:11:58+00:00",
   "sends": {
     "fashion-0061:tiktok": {
       "data": {
@@ -17,7 +17,7 @@
       },
       "error": {
         "code": "ok",
-        "log_id": "2026113012565471AE150E4FA3249B96AA",
+        "log_id": "20261130131203027B74D6BC74E5C4080B",
         "message": ""
       },
       "sent": "2026-11-29T10:33:01+00:00"
@@ -28,7 +28,7 @@
       },
       "error": {
         "code": "ok",
-        "log_id": "20261130125655960A6FDA76B151E76F62",
+        "log_id": "202611301312038A61D7128006E1B241DA",
         "message": ""
       },
       "sent": "2026-11-29T14:30:02+00:00"

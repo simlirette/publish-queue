@@ -9,18 +9,18 @@
       "open_id": "-000VaQHDI7OjSPW8ae4jF_ovPLH_WZG1Npk"
     }
   },
-  "checked": "2026-11-30T14:16:25+00:00",
+  "checked": "2026-11-30T14:31:33+00:00",
   "sends": {
-    "fashion-v0028:tiktok": {
+    "fashion-v0029:tiktok": {
       "data": {
         "status": "SEND_TO_USER_INBOX"
       },
       "error": {
         "code": "ok",
-        "log_id": "20261130221628A27DC620976889161EE5",
+        "log_id": "20261130223202FA059C401D9E5716CC99",
         "message": ""
       },
-      "sent": "2026-11-29T14:30:02+00:00"
+      "sent": "2026-11-30T14:31:33+00:00"
     }
   }
 }

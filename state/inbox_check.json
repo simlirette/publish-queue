@@ -9,7 +9,7 @@
       "open_id": "-000VaQHDI7OjSPW8ae4jF_ovPLH_WZG1Npk"
     }
   },
-  "checked": "2026-12-01T16:45:21+00:00",
+  "checked": "2026-12-01T17:00:26+00:00",
   "sends": {
     "fashion-v0031:tiktok": {
       "data": {
@@ -17,7 +17,7 @@
       },
       "error": {
         "code": "ok",
-        "log_id": "20261202004523484D8D0826732387A92F",
+        "log_id": "202612020100283CA5451292C3C67BA95A",
         "message": ""
       },
       "sent": "2026-12-01T14:33:22+00:00"
